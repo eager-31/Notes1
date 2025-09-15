@@ -1,0 +1,15 @@
+// tsconfig.json
+
+{
+  "compilerOptions": {
+    "target": "es2016",
+    "module": "commonjs",
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": "./dist" // Vercel ke liye build output directory
+  },
+  "include": ["src/**/*.ts"], // Sirf 'src' folder ki files ko compile karein
+  "exclude": ["node_modules"]
+}
